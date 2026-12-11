@@ -8,6 +8,7 @@ from typing import Generator, Optional
 from .model.voiceclone1 import VoiceCloneModel, LoRAConfig
 from .model.voiceclone2 import VoiceClone2Model
 from .model.utils import next_and_close
+from huggingface_hub import snapshot_download
 
 
 def resolve_model_path(

@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Voice Clone — Realistic Multilingual TTS & Voice Cloning</title>
+  <meta name="description" content="Voice Clone is a tokenizer-free text-to-speech and voice cloning project. Generate natural speech, clone voices, and control style with a clean, professional web experience." />
+  <meta name="theme-color" content="#0b1020" />
+  <meta property="og:title" content="Voice Clone" />
+  <meta property="og:description" content="Realistic multilingual speech generation and true-to-life voice cloning." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Ambient background -->
+  <div class="bg-orb orb-a"></div>
+  <div class="bg-orb orb-b"></div>
+  <div class="bg-grid"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Voice Clone home">
+        <img src="./assets/logo.svg" alt="Voice Clone logo" class="brand-logo" />
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#features">Features</a>
+        <a href="#demo">Demo</a>
+        <a href="#how">How it works</a>
+        <a href="#quickstart">Quick start</a>
+        <a href="https://github.com/CROGNIZANT/voice-clone" target="_blank" rel="noopener" class="btn btn-ghost btn-small">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.03c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.83 1.24 1.83 1.24 1.07 1.83 2.81 1.3 3.5 1 .11-.78.42-1.31.76-1.61-2.67-.31-5.47-1.34-5.47-5.95 0-1.31.47-2.39 1.24-3.23-.13-.31-.54-1.54.12-3.21 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6.01 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.67.25 2.9.12 3.21.77.84 1.24 1.92 1.24 3.23 0 4.62-2.81 5.64-5.49 5.94.43.37.82 1.1.82 2.22v3.29c0 .32.21.69.83.58A12 12 0 0 0 12 .5Z"/></svg>
+          GitHub
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="dot"></span>
+            Open-source TTS &amp; Voice Cloning
+          </p>
+          <h1>Give your words a <span class="gradient-text">real voice</span>.</h1>
+          <p class="hero-lead">
+            <strong>Voice Clone</strong> turns text into natural, expressive speech. Clone a voice from a short sample,
+            guide style with a prompt, and generate studio-quality audio — powered by a tokenizer-free diffusion architecture.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#quickstart">Get started</a>
+            <a class="btn btn-secondary" href="https://github.com/CROGNIZANT/voice-clone" target="_blank" rel="noopener">View on GitHub</a>
+          </div>
+          <div class="hero-meta">
+            <div class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48 2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48 2.83-2.83"/></svg>
+              <span>48kHz output</span>
+            </div>
+            <div class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m2 12 20 0M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>
+              <span>Multilingual</span>
+            </div>
+            <div class="meta-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
+              <span>Streaming ready</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product preview card -->
+        <div class="hero-visual">
+          <div class="app-card">
+            <div class="app-card-top">
+              <div class="window-dots"><span></span><span></span><span></span></div>
+              <div class="app-card-title">Voice Clone Studio</div>
+              <div class="status-pill"><span class="status-dot"></span>Ready</div>
+            </div>
+            <div class="app-card-body">
+              <div class="mode-tabs">
+                <button class="mode-tab active" data-mode="design" type="button">Voice Design</button>
+                <button class="mode-tab" data-mode="clone" type="button">Clone</button>
+                <button class="mode-tab" data-mode="ultimate" type="button">Ultimate</button>
+              </div>
+
+              <div class="field">
+                <label class="field-label">Control instruction <span class="muted">(optional)</span></label>
+                <div class="field-input" id="previewPrompt">A warm young female voice, calm and friendly, natural pace.</div>
+              </div>
+
+              <div class="field">
+                <label class="field-label">Text to speak</label>
+                <div class="field-input field-input-text" id="previewText">Hello! This is Voice Clone — realistic speech, made simple.</div>
+              </div>
+
+              <div class="waveform-wrap">
+                <div class="waveform" id="waveform" aria-hidden="true">
+                  <!-- bars injected by JS -->
+                </div>
+                <div class="waveform-meta">
+                  <span class="wave-time">00:00 / 00:04</span>
+                  <span class="wave-quality">48 kHz · Mono</span>
+                </div>
+              </div>
+
+              <div class="player-row">
+                <button class="play-btn" id="playBtn" type="button" aria-label="Play demo" aria-pressed="false">
+                  <svg class="icon-play" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5L8 5.5Z"/></svg>
+                  <svg class="icon-pause" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3v14H7V5Zm7 0h3v14h-3V5Z"/></svg>
+                </button>
+                <div class="player-info">
+                  <div class="player-title">Generated preview</div>
+                  <div class="player-sub" id="playerSub">Voice Design · warm &amp; natural</div>
+                </div>
+                <button class="btn btn-primary btn-small generate-mock" id="generateMock" type="button">
+                  <span class="btn-label">Generate</span>
+                  <span class="btn-spinner"></span>
+                </button>
+              </div>
+              <p class="preview-note">Interactive preview. Run the local app for real voice generation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature strip -->
+    <section class="strip">
+      <div class="container strip-inner">
+        <span class="strip-label">Built for</span>
+        <div class="strip-items">
+          <span>Voice Design</span>
+          <span class="sep">•</span>
+          <span>Voice Cloning</span>
+          <span class="sep">•</span>
+          <span>Multilingual TTS</span>
+          <span class="sep">•</span>
+          <span>Streaming</span>
+          <span class="sep">•</span>
+          <span>Fine-tuning (LoRA)</span>
+        </div>
+      </div>
+    </section>
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow eyebrow-center"><span class="dot"></span>Capabilities</p>
+          <h2>Everything you need for <span class="gradient-text">lifelike speech</span></h2>
+          <p class="section-lead">From a single line of text to a fully cloned voice — Voice Clone gives you a clean workflow and professional-quality audio.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg>
+            </div>
+            <h3>True-to-life cloning</h3>
+            <p>Clone a voice from a short reference clip and keep the speaker’s timbre, feel, and presence.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+            </div>
+            <h3>Voice design by prompt</h3>
+            <p>Describe the voice you imagine — gender, age, tone, emotion, pace — and generate it from text alone.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="m2 12 20 0M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg>
+            </div>
+            <h3>Multilingual speech</h3>
+            <p>Generate natural speech across languages with a single model and a consistent workflow.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 10v3M6 7v9M10 4v15M14 7v9M18 10v3M22 11v1"/></svg>
+            </div>
+            <h3>48kHz studio quality</h3>
+            <p>High-fidelity audio output designed to sound clear, rich, and ready for real use.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>
+            </div>
+            <h3>Streaming generation</h3>
+            <p>Built-in streaming support for responsive, low-latency experiences and interactive apps.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z"/></svg>
+            </div>
+            <h3>Fine-tune your way</h3>
+            <p>Adapt to a speaker or domain with LoRA / full fine-tuning tools included in the project.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demo / Modes -->
+    <section class="section section-alt" id="demo">
+      <div class="container demo-grid">
+        <div class="demo-copy">
+          <p class="eyebrow"><span class="dot"></span>Three powerful modes</p>
+          <h2>One model. <span class="gradient-text">Many voices.</span></h2>
+          <p class="section-lead">Pick the workflow that fits your task — from pure imagination to precise voice reproduction.</p>
+
+          <div class="mode-list">
+            <button class="mode-item active" data-mode="design" type="button">
+              <span class="mode-num">01</span>
+              <span class="mode-item-body">
+                <span class="mode-item-title">Voice Design</span>
+                <span class="mode-item-desc">Create a brand-new voice from a natural-language description. No reference audio needed.</span>
+              </span>
+            </button>
+            <button class="mode-item" data-mode="clone" type="button">
+              <span class="mode-num">02</span>
+              <span class="mode-item-body">
+                <span class="mode-item-title">Voice Cloning</span>
+                <span class="mode-item-desc">Upload a short reference clip and generate new speech in the same voice.</span>
+              </span>
+            </button>
+            <button class="mode-item" data-mode="ultimate" type="button">
+              <span class="mode-num">03</span>
+              <span class="mode-item-body">
+                <span class="mode-item-title">Ultimate Cloning</span>
+                <span class="mode-item-desc">Provide reference audio + transcript for the most faithful, nuance-preserving result.</span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="demo-panel">
+          <div class="demo-panel-card">
+            <div class="demo-panel-head">
+              <span class="demo-panel-kicker" id="demoKicker">Mode 01</span>
+              <h3 id="demoTitle">Voice Design</h3>
+              <p id="demoDesc">Describe the voice you want and let Voice Clone bring it to life.</p>
+            </div>
+            <div class="demo-fields">
+              <div class="demo-field" id="demoRefRow">
+                <span class="demo-field-label">Reference audio</span>
+                <span class="demo-field-value" id="demoRef">Not required</span>
+              </div>
+              <div class="demo-field">
+                <span class="demo-field-label">Control instruction</span>
+                <span class="demo-field-value" id="demoControl">“A warm young female voice, calm and friendly.”</span>
+              </div>
+              <div class="demo-field">
+                <span class="demo-field-label">Target text</span>
+                <span class="demo-field-value" id="demoText">“Hello! This is Voice Clone — realistic speech, made simple.”</span>
+              </div>
+            </div>
+            <div class="demo-code">
+              <div class="code-bar">
+                <span class="code-lang">Python</span>
+                <span class="code-hint">example</span>
+              </div>
+              <pre><code id="demoCode">from voiceclone import VoiceClone
+import soundfile as sf
+
+model = VoiceClone.from_pretrained("/path/to/model")
+
+wav = model.generate(
+    text="(A warm young female voice, calm and friendly)"
+         "Hello! This is Voice Clone.",
+)
+sf.write("out.wav", wav, model.tts_model.sample_rate)</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- How it works -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow eyebrow-center"><span class="dot"></span>How it works</p>
+          <h2>From text to voice in <span class="gradient-text">three steps</span></h2>
+          <p class="section-lead">A simple flow on the surface, powered by a modern tokenizer-free speech model underneath.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Pick a mode</h3>
+            <p>Choose voice design, cloning, or ultimate cloning depending on how much control you need.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true">
+            <svg width="100%" height="2" viewBox="0 0 100 2" preserveAspectRatio="none"><line x1="0" y1="1" x2="100" y2="1" stroke="url(#lineg)" stroke-width="2" stroke-dasharray="4 4"/><defs><linearGradient id="lineg" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7C5CFC" stop-opacity="0"/><stop offset="50%" stop-color="#7C5CFC"/><stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/></linearGradient></defs></svg>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Add your input</h3>
+            <p>Write the text to speak, and optionally add a reference voice or a style instruction.</p>
+          </div>
+          <div class="step-connector" aria-hidden="true">
+            <svg width="100%" height="2" viewBox="0 0 100 2" preserveAspectRatio="none"><line x1="0" y1="1" x2="100" y2="1" stroke="url(#lineg2)" stroke-width="2" stroke-dasharray="4 4"/><defs><linearGradient id="lineg2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#7C5CFC" stop-opacity="0"/><stop offset="50%" stop-color="#22D3EE"/><stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/></linearGradient></defs></svg>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Generate &amp; use</h3>
+            <p>Produce a natural waveform you can preview, download, or stream into your own product.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick start -->
+    <section class="section section-alt" id="quickstart">
+      <div class="container quick-grid">
+        <div class="quick-copy">
+          <p class="eyebrow"><span class="dot"></span>Quick start</p>
+          <h2>Run the real app <span class="gradient-text">locally</span></h2>
+          <p class="section-lead">
+            This GitHub Pages site is a polished front page for the project. The actual voice generation runs in the
+            included Gradio app (it needs a Python environment + model weights).
+          </p>
+          <ul class="check-list">
+            <li><span class="check">✓</span><span>Clone this repo and install dependencies</span></li>
+            <li><span class="check">✓</span><span>Download a compatible model (e.g. <code>openbmb/VoxCPM2</code>)</span></li>
+            <li><span class="check">✓</span><span>Launch the web UI and generate speech</span></li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/CROGNIZANT/voice-clone#-run-the-web-demo-locally" target="_blank" rel="noopener">Read the setup guide</a>
+            <a class="btn btn-secondary" href="https://github.com/CROGNIZANT/voice-clone" target="_blank" rel="noopener">Open repository</a>
+          </div>
+          <p class="quick-note">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="vertical-align:-3px" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            Tip: for real-time GPU serving, see <a href="https://github.com/a710128/nanovllm-voxcpm" target="_blank" rel="noopener">Nano-vLLM-VoxCPM</a>.
+          </p>
+        </div>
+
+        <div class="code-panel">
+          <div class="code-bar">
+            <div class="code-tabs">
+              <button class="code-tab active" data-codetab="install" type="button">Install</button>
+              <button class="code-tab" data-codetab="python" type="button">Python</button>
+              <button class="code-tab" data-codetab="web" type="button">Web UI</button>
+            </div>
+            <button class="copy-btn" id="copyCodeBtn" type="button" aria-label="Copy code">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span>Copy</span>
+            </button>
+          </div>
+          <pre class="code-block"><code id="quickCode">git clone https://github.com/CROGNIZANT/voice-clone.git
+cd voice-clone
+pip install -e .
+
+# download a compatible model (example: VoxCPM2)
+pip install huggingface_hub
+huggingface-cli download openbmb/VoxCPM2 --local-dir ./models/VoxCPM2</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <div class="cta-card">
+          <div>
+            <p class="eyebrow"><span class="dot"></span>Open source</p>
+            <h2>Build something people want to <span class="gradient-text">listen to</span>.</h2>
+            <p class="section-lead">Voice Clone is ready to explore, extend, and ship. Star the repo and make it your own.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="https://github.com/CROGNIZANT/voice-clone" target="_blank" rel="noopener">Star on GitHub</a>
+            <a class="btn btn-secondary" href="https://github.com/CROGNIZANT/voice-clone/fork" target="_blank" rel="noopener">Fork project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/logo.svg" alt="Voice Clone" class="footer-logo" />
+        <p>Realistic multilingual speech generation &amp; voice cloning.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Project</h4>
+          <a href="#features">Features</a>
+          <a href="#demo">Demo</a>
+          <a href="#quickstart">Quick start</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="https://github.com/CROGNIZANT/voice-clone" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/CROGNIZANT/voice-clone/blob/main/README.md" target="_blank" rel="noopener">Documentation</a>
+          <a href="https://github.com/CROGNIZANT/voice-clone/issues" target="_blank" rel="noopener">Issues</a>
+        </div>
+        <div class="footer-col">
+          <h4>Community</h4>
+          <a href="https://github.com/CROGNIZANT/voice-clone/discussions" target="_blank" rel="noopener">Discussions</a>
+          <a href="https://github.com/CROGNIZANT/voice-clone/blob/main/LICENSE" target="_blank" rel="noopener">Apache-2.0 License</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Voice Clone. Built by <a href="https://github.com/CROGNIZANT" target="_blank" rel="noopener">CROGNIZANT</a>.</span>
+      <span class="footer-note">Made for the community.</span>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>

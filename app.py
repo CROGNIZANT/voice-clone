@@ -423,8 +423,19 @@ def create_demo_interface(demo: VoiceCloneDemo):
     with gr.Blocks() as interface:
         gr.HTML(
             '<div class="logo-container">'
-            '<img src="/gradio_api/file=assets/voiceclone_logo.png" alt="VoiceClone Logo">'
-            "</div>"
+            '<div style="display:inline-flex;align-items:center;gap:14px;'
+            'padding:10px 18px;border-radius:18px;'
+            'background:linear-gradient(135deg,rgba(124,92,252,0.12),rgba(34,211,238,0.10));'
+            'border:1px solid rgba(124,92,252,0.18);">'
+            '<span style="font-size:42px;line-height:1;filter:drop-shadow(0 6px 14px rgba(0,0,0,0.18));">🤠</span>'
+            '<div style="text-align:left;line-height:1.1;">'
+            '<div style="font-size:30px;font-weight:800;letter-spacing:-0.02em;'
+            'font-family:Inter,Arial,sans-serif;color:#1f2937;">'
+            'Voice <span style="background:linear-gradient(135deg,#7C5CFC,#22D3EE);'
+            '-webkit-background-clip:text;background-clip:text;color:transparent;">Clone</span></div>'
+            '<div style="margin-top:4px;font-size:12px;font-weight:600;letter-spacing:0.08em;'
+            'text-transform:uppercase;color:#6b7280;">Realistic TTS & Voice Cloning</div>'
+            '</div></div></div>'
         )
 
         gr.Markdown(I18N("usage_instructions"))
