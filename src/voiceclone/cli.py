@@ -204,10 +204,10 @@ def load_model(args):
             print(f"Failed to load model (local): {e}", file=sys.stderr)
             sys.exit(1)
 
-    # Load from  Hub
+    # Load from model path/id (local)
     try:
         model = VoiceClone.from_pretrained(
-            hf_model_id=args.hf_model_id,
+            model_path=args.hf_model_id or args.model_path,
             load_denoiser=not args.no_denoiser,
             zipenhancer_model_id=zipenhancer_path,
             cache_dir=args.cache_dir,
@@ -217,7 +217,7 @@ def load_model(args):
             lora_config=lora_config,
             lora_weights_path=lora_weights_path,
         )
-        print("Model loaded (from_pretrained).", file=sys.stderr)
+        print("Model loaded.", file=sys.stderr)
         return model
     except Exception as e:
         print(f"Failed to load model (from_pretrained): {e}", file=sys.stderr)
